@@ -1,0 +1,9 @@
+# File biên dịch
+*.exe
+*.o
+*.out
+
+# File tạm của Word và IDE
+~$*.docx
+~$*.doc
+.vscode/
